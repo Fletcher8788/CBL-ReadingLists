@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[2012-2013] X-Men Era Eighteen.One The Return of The Phoenix (UXRO)</Name>
-<NumIssues>123</NumIssues>
+<NumIssues>85</NumIssues>
 <Books>
 <Book Series="Uncanny X-Men" Number="9" Volume="2011" Year="2012">
 <Database Name="cv" Series="43785" Issue="322747" />
@@ -24,8 +24,8 @@
 <Book Series="Avengers Vs. X-Men" Number="0" Volume="2012" Year="2012">
 <Database Name="cv" Series="47331" Issue="324839" />
 </Book>
-<Book Series="Marvel Point One" Number="1" Volume="2011" Year="2011">
-<Database Name="cv" Series="41854" Issue="284853" />
+<Book Series="Point One" Number="1" Volume="2012" Year="2012">
+<Database Name="cv" Series="43893" Issue="301659" />
 </Book>
 <Book Series="Avengers Vs. X-Men" Number="1" Volume="2012" Year="2012">
 <Database Name="cv" Series="47331" Issue="326860" />

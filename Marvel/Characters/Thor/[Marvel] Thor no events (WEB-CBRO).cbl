@@ -1467,6 +1467,9 @@
 <Book Series="Thor" Number="8" Volume="2025" Year="2026">
 <Database Name="cv" Series="166460" Issue="1159702" />
 </Book>
+<Book Series="Thor" Number="9" Volume="2025" Year="2026">
+<Database Name="cv" Series="166460" Issue="1162509" />
+</Book>
 </Books>
 <Matchers />
 </ReadingList>

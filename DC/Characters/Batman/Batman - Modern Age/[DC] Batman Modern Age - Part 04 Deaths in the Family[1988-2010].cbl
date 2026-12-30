@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[DC] Batman Modern Age - Part 04 Deaths in the Family[1988-2010]</Name>
-<NumIssues>93</NumIssues>
+<NumIssues>90</NumIssues>
 <Books>
 <Book Series="The Batman Chronicles" Number="9" Volume="1995" Year="1997">
 <Database Name="cv" Series="6598" Issue="173359" />
@@ -82,7 +82,7 @@
 <Database Name="cv" Series="25378" Issue="149829" />
 </Book>
 <Book Series="Batman: Hong Kong" Number="1" Volume="2003" Year="2003">
-<Database Name="cv" Series="19124" Issue="19124" />
+<Database Name="cv" Series="19124" Issue="114319" />
 </Book>
 <Book Series="Batman Confidential" Number="13" Volume="2007" Year="2008">
 <Database Name="cv" Series="18231" Issue="127421" />

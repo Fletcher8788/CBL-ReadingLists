@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[Spider-Man] 08 - The Early 90s - Venomous</Name>
-<NumIssues>194</NumIssues>
+<NumIssues>193</NumIssues>
 <Books>
 <Book Series="The Amazing Spider-Man" Number="296" Volume="1963" Year="1988">
 <Database Name="cv" Series="2127" Issue="29137" />
@@ -15,8 +15,8 @@
 <Book Series="Web of Spider-Man" Number="36" Volume="1985" Year="1988">
 <Database Name="cv" Series="3519" Issue="29385" />
 </Book>
-<Book Series="The Spectacular Spider-Man" Number="134" Volume="1976" Year="1988">
-<Database Name="cv" Series="2870" Issue="29152" />
+<Book Series="Peter Parker, the Spectacular Spider-Man" Number="134" Volume="1980" Year="1988">
+<Database Name="cv" Series="139754" Issue="29152" />
 </Book>
 <Book Series="The Spectacular Spider-Man" Number="135" Volume="1976" Year="1988">
 <Database Name="cv" Series="2870" Issue="29269" />
@@ -585,3 +585,4 @@
 </Books>
 <Matchers />
 </ReadingList>
+
